@@ -1,0 +1,30 @@
+# Menu principal (cabeçalho) em português
+
+[[main]]
+  name = "Artigos"
+  pageRef = "posts"
+  weight = 10
+
+[[main]]
+  name = "Etiquetas"
+  pageRef = "tags"
+  weight = 20
+
+[[main]]
+  name = "Sobre"
+  pageRef = "about"
+  weight = 30
+
+# Botão de pesquisa
+[[main]]
+  identifier = "search"
+  weight = 99
+  [main.params]
+    action = "search"
+
+# Seletor de língua (Português / English)
+[[main]]
+  identifier = "locale"
+  weight = 100
+  [main.params]
+    action = "locale"

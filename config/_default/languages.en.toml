@@ -1,0 +1,28 @@
+# English (second language)
+
+locale = "en"
+label = "English"
+direction = "ltr"
+weight = 2
+
+# EDIT: the blog's name
+title = "Sweet Spot"
+
+[params]
+  dateFormat = "2 January 2006"
+  description = "A personal corner for ideas, notes and stories."
+  mainSections = ["posts"]
+
+[params.author]
+  # EDIT: your name and a short line shown on the home page
+  name = "Francisco Marques"
+  headline = "Bem-vinda"
+  # image = "img/author.jpg"   # photo: put the file in assets/img/author.jpg
+  # EDIT (optional): links shown as icons on the home page.
+  # Remove the leading "#" and change the addresses.
+  links = [
+    # { email = "mailto:your@email.com" },
+    # { github = "https://github.com/YOUR-USERNAME" },
+    # { instagram = "https://instagram.com/your-username" },
+    # { linkedin = "https://linkedin.com/in/your-username" },
+  ]

@@ -1,0 +1,28 @@
+# Português (língua principal)
+
+locale = "pt-PT"
+label = "Português"
+direction = "ltr"
+weight = 1
+
+# EDITAR: o nome do blogue
+title = "Sweet Spot"
+
+[params]
+  dateFormat = "2 de January de 2006"
+  description = "Um cantinho pessoal para ideias, notas e histórias."
+  mainSections = ["posts"]
+
+[params.author]
+  # EDITAR: o teu nome e uma frase curta que aparece na página inicial
+  name = "Francisco Marques"
+  headline = "Bem-vinda"
+  # image = "img/author.jpg"   # foto: põe o ficheiro em assets/img/author.jpg
+  # EDITAR (opcional): ligações que aparecem como ícones na página inicial.
+  # Tira o "#" do início das linhas e muda os endereços.
+  links = [
+    # { email = "mailto:o.teu@email.pt" },
+    # { github = "https://github.com/O-TEU-UTILIZADOR" },
+    # { instagram = "https://instagram.com/o-teu-utilizador" },
+    # { linkedin = "https://linkedin.com/in/o-teu-utilizador" },
+  ]

@@ -1,0 +1,42 @@
+# ============================================================
+#  Configuração geral do blogue (Hugo + tema Congo)
+#  Os textos de cada língua (título, nome, menus) estão em
+#  languages.pt.toml / languages.en.toml e menus.pt.toml / menus.en.toml
+#  As cores e opções visuais estão em params.toml
+# ============================================================
+
+theme = "congo"
+
+# EDITAR (opcional): quando o site estiver no ar, o GitHub Actions
+# substitui isto automaticamente pelo endereço real. Só precisas de
+# mudar se publicares noutro serviço (Netlify, Cloudflare, etc.).
+baseURL = "https://example.org/"
+
+# Português é a língua principal (endereços sem prefixo: /sobre/).
+# Inglês fica em /en/ (ex.: /en/about/).
+defaultContentLanguage = "pt"
+defaultContentLanguageInSubdir = false
+
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+# O JSON na página inicial é o que alimenta a pesquisa.
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  tag = "tags"
+
+[privacy]
+  [privacy.vimeo]
+    enableDNT = true
+  [privacy.x]
+    enableDNT = true
+  [privacy.youTube]
+    privacyEnhanced = true
+
+[services]
+  [services.x]
+    disableInlineCSS = true

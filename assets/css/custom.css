@@ -1,0 +1,7 @@
+/* Os teus ajustes visuais ficam aqui (este ficheiro é carregado automaticamente). */
+
+/* Remove as aspas invertidas que o estilo base põe à volta do código dentro de texto. */
+.prose code::before,
+.prose code::after {
+  content: none;
+}

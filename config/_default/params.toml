@@ -1,0 +1,63 @@
+# ============================================================
+#  Aspeto e comportamento do tema Congo
+# ============================================================
+
+# Cores. Opções: congo, avocado, cherry, fire, ocean, sage, slate, ...
+# ("slate" é sóbrio e neutro; experimenta "ocean" para algo mais azul)
+colorScheme = "slate"
+
+# Modo claro por defeito; se o visitante tiver o telemóvel/computador
+# em modo escuro, o site acompanha.
+defaultAppearance = "light"
+autoSwitchAppearance = true
+
+enableSearch = true       # pesquisa (ícone de lupa no menu)
+enableCodeCopy = true     # botão "copiar" nos blocos de código
+enableImageLazyLoading = true
+enableImageWebp = true
+fingerprintAlgorithm = "sha256"
+
+[header]
+  layout = "basic"        # alternativas: hamburger, hybrid
+  showTitle = true
+
+[footer]
+  showCopyright = true
+  showThemeAttribution = true
+  showAppearanceSwitcher = true   # botão claro/escuro no rodapé
+  showScrollToTop = true
+
+[homepage]
+  layout = "profile"      # apresentação pessoal; alternativa: "page" (só texto)
+  showRecent = true       # mostra os artigos mais recentes por baixo
+  recentLimit = 5
+
+[article]
+  showDate = true
+  showDateUpdated = false
+  showAuthor = false
+  showBreadcrumbs = false
+  showDraftLabel = true
+  showEdit = false
+  showHeadingAnchors = true
+  showPagination = true
+  invertPagination = false
+  showReadingTime = true
+  showTableOfContents = true
+  showTaxonomies = true     # mostra as etiquetas no fim do artigo
+  showWordCount = false
+  showComments = false
+
+[list]
+  showBreadcrumbs = false
+  showSummary = true
+  showTableOfContents = false
+  showTaxonomies = false
+  groupByYear = true
+  paginationWidth = 1
+
+[sitemap]
+  excludedKinds = ["taxonomy", "term"]
+
+[taxonomy]
+  showTermCount = true
